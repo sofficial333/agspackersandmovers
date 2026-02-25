@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankhla Consultants Profile</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./tailwind.config.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+ 
+<body class="overflow-x-hidden font-serif bg-linear-to-r/longer from-indigo-50 to-teal-50">
+  <!-- Load Header -->
+  <div id="header"></div>
+  
+
+<!-- Services Introduction Section (as per reference image) -->
+<section class="w-full bg-gradient-to-r from-white via-slate-50 to-[#eaf1f5] py-11 pt-33 px-0 ">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 px-[6%] sm:px-[6%]">
+    <!-- Left: Text -->
+    <div class="flex-1 max-w-133 min-w-[320px] mb-8 md:mb-0">
+      <p class=" text-gray-700 mb-2">Renowned for setting the standards in</p>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-semibold leading-tight mb-2">
+        <span class="text-[#7c3aed] font-bold">Packing, Moving & Logistics Services</span><br>
+        <span class="text-gray-800 font-normal">Across Delhi NCR, Pan India & Internationally for <span class="text-[#7c3aed] font-bold">18+ years</span></span>
+      </h1>
+    </div>
+    <!-- Right: Illustrations -->
+    
+      <img src="./images/5.png" alt="AGS Packers and Movers" class="w-99 sm:w-99 rounded-xl shadow-md bg-white" loading="lazy">
+  </div>
+</section>
+
+
+
+<!-- OUR USP's Section -->
+<section class="w-full py-16 px-[8%] sm:px-[13%]">
+  <div class="max-w-7xl mx-auto">
+    <!-- Header -->
+    <div class="mb-12">
+      <h2 class="text-4xl sm:text-5xl font-bold mb-4">OUR USP's</h2>
+      <p class="text-lg sm:text-2xl mb-6">Our Innovation, Your Delight!</p>
+    </div>
+
+    <!-- Main Container with Grid and Image Display -->
+    <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+      <!-- Left: Services Grid -->
+      <div class="flex-1">
+        <div class="grid grid-cols-3 gap-4">
+          <!-- Trucking Cube -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/truck.png"
+            data-title="TRUCKING CUBE">
+            <div class="text-5xl mb-4">📦</div>
+            <p class=" hover:text-gray-900 font-bold text-center text-sm sm:text-base">TRUCKING CUBE</p>
+          </div>
+
+          <!-- LED TV Box -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/tvBox.png"
+            data-title="LED TV BOX">
+            <div class="text-5xl mb-4">📺</div>
+            <p class="text-white hover:text-gray-900 font-bold text-center text-sm sm:text-base">LED TV BOX</p>
+          </div>
+
+          <!-- Carton Box -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/5.png"
+            data-title="CARTON BOX">
+            <div class="text-5xl mb-4">📦</div>
+            <p class="text-white hover:text-gray-900 font-bold text-center text-sm sm:text-base">CARTON BOX</p>
+          </div>
+
+          <!-- Special Car Carrier -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/4.png"
+            data-title="SPECIAL CAR CARRIER">
+            <div class="text-5xl mb-4">🚗</div>
+            <p class="text-white hover:text-gray-900 font-bold text-center text-sm sm:text-base">SPECIAL CAR CARRIER</p>
+          </div>
+
+          <!-- Smart Vehicle -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/3.png"
+            data-title="SMART VEHICLE">
+            <div class="text-5xl mb-4">🚚</div>
+            <p class="text-white hover:text-gray-900 font-bold text-center text-sm sm:text-base">SMART VEHICLE</p>
+          </div>
+
+          <!-- Bike Stand -->
+          <div 
+            class="bg-red-600 border-2 border-white rounded-lg p-6 cursor-pointer hover:bg-yellow-400 transition duration-300 flex flex-col items-center justify-center aspect-square usp-card"
+            data-image="./images/2.png"
+            data-title="BIKE STAND">
+            <div class="text-5xl mb-4">🏍️</div>
+            <p class="text-white hover:text-gray-900 font-bold text-center text-sm sm:text-base">BIKE STAND</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Image Display -->
+      <div class="flex-1 flex items-center justify-center">
+        <div class="w-full bg-white rounded-lg shadow-2xl overflow-hidden">
+          <img 
+            id="uspImage" 
+            src="./images/truck.png" 
+            alt="TRUCKING CUBE" 
+            class="w-full h-auto object-cover aspect-square sm:aspect-auto">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!----------Our Services---------------------->
+
+<div class="w-full px-[8%] sm:px-[13%] py-11 scroll-mt-20">
+    <h2 class="text-center text-5xl py-3">Our Services</h2>
+    <h4 class="text-center mb-2 text-lg">Premium Relocation & Logistics Solutions</h4>
+    <p class= "text-center max-w-5xl mx-auto mt-5 mb-12">We offer world-class packing, moving, and logistics solutions across India and the globe. Our domain-specific services are crafted to assist individuals and businesses with safe, secure, and timely relocation management under various domains.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 my-10">
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/2.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900">Household Shifting</h3>
+                <p class="text-sm text-gray-800 leading-5">We have developed expedient and luminous ways to move your household possessions anywhere within the territory and abroad at the best prices.</p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/3.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> Office Shifting </h3>
+                <p class="text-sm text-gray-800 leading-5">We offer fast and reliable shifting services to move your corporate goods, servers, and furniture safely and within the stipulated timeframe. </p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/4.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> Car Transportation </h3>
+                <p class="text-sm text-gray-800 leading-5"> Our car transportation services enable us to move your valuable vehicles conveniently and safely to your desired location using specialized carriers. </p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/w.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> Warehousing Services </h3>
+                <p class="text-sm text-gray-800 leading-5"> Comprehensive warehousing solutions offering safe, organized, and scalable storage for goods of all types with modern inventory management. </p>
+            </div>
+        <!------------------Services 2nd row------------------>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/16.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> International Moving</h3>
+                <p class="text-sm text-gray-800 leading-5"> Complete international moving solutions designed for a smooth overseas transition with expert packing and coordinated logistics.</p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2
+            hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/h.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> Home Storage</h3>
+                <p class="text-sm text-gray-800 leading-5"> Safe and flexible home storage solutions designed to protect your belongings for short or long durations in clean, secure facilities.</p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2 hover:shadow-[4px_4py_0_#000] cursor-pointer 
+hover:bg-[#f8f1fc] shadow-sm hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/t.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> ODC Transportation</h3>
+                <p class="text-sm text-gray-800 leading-5"> Specialized ODC transportation solutions designed for oversized and heavy cargo with advanced equipment and expert planning.</p>
+            </div>
+            <div class="border bg-green-50 border-gray-400 rounded-lg px-2 py-2 hover:shadow-[4px_4py_0_#000] cursor-pointer hover:bg-[#f8f1fc] shadow-sm
+            hover:-translate-y-1 duration-500 justify-center">
+                <img src="./images/s.png" alt="" class="w-100">
+                <h3 class="text-lg my-4 text-gray-900"> Supply Chain</h3>
+                <p class="text-sm text-gray-800 leading-5"> Integrated supply chain solutions for efficient and seamless movement of goods from procurement to delivery.</p>
+            </div>
+        </div>
+</div>
+</div>
+
+
+
+<!------------------Logistics Services- --------------->
+<div class="w-full px-[8%] sm:px-[13%] py-11  gap-10 scroll-mt-20">
+    <h3 class="text-center text-3xl py-5">Specialized Logistics Services</h3>
+    <p class= "text-center max-w-5xl mx-auto mt-3 mb-12"> We offer comprehensive logistics, industrial, and transportation solutions across India. Our domain-specific services are crafted to assist businesses with the necessary infrastructure, fleet, and management for seamless operations.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 py-2">
+         <div class="aspect-square bg-[url('./images/air.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-bold text-xl py-2">  Air Cargo </h2>
+                <p class="text-sm py-1"> Fast and secure air freight services for urgent deliveries. </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/sea.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">   Sea Freight    </h2>
+                <p class="text-s py-1">  Cost-effective ocean freight solutions for international trade.   </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/t2.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">  Transportation </h2>
+                <p class="text-sm  py-1">  Efficient road transportation with GPS-enabled fleet. </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/in.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">  Insurance Coverage   </h2>
+                <p class="text-sm py-1"> Comprehensive transit insurance for complete peace of mind.  </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/p.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">     Packing Services  </h2>
+                <p class="text-sm py-1">   Expert packing using high-quality materials like bubble wrap and cartons.   </p>
+              </div>
+           </div>
+         </div>
+         
+         <div class="aspect-square bg-[url('./images/lo.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">  Loading & Unloading </h2>
+                <p class="text-sm py-1">  Professional handling of goods during loading and unloading to prevent damage. </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/unp.png')] bg-no-repeat 
+         bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">   Unpacking Services   </h2>
+                <p class="text-sm py-1">  We help you settle in by unpacking and arranging your items at the new location. </p>
+              </div>
+           </div>
+         </div>
+         <div class="aspect-square bg-[url('./images/e.png')] bg-no-repeat 
+         bg-cover bg-center rounded-lg relative cursor-pointer group">
+           <div class="bg-white/66  group-hover:bg-lime-300 w-95/100 h-33 rounded-md absolute bottom-1 left-1/2 -translate-x-1/2 
+         py-3 px-3 flex items-center justify-between duration-500 group-hover:bottom-3 border shadow-[2px_2px_0_#000]">
+              <div>
+                <h2 class="font-semibold text-xl py-1">   Escort Services    </h2>
+                <p class="text-sm py-1">   Our escort travels with the vehicle to ensure the safety and security of your goods.   </p>
+              </div>
+           </div>
+         </div>
+    </div>  
+</div>
+
+<!------------------Logistics Services- --------------->
+<div class="w-full px-[8%] sm:px-[13%] py-11  gap-10 scroll-mt-20">
+    <h3 class="text-center text-3xl py-5">Other Specialized Logistics Services</h3>
+    <p class= "text-center max-w-5xl mx-auto mt-3 mb-12"> We offer comprehensive logistics, industrial, and transportation solutions across India. Our domain-specific services are crafted to assist businesses with the necessary infrastructure, fleet, and management for seamless operations.</p>
+            
+</div>
+<!-- Load Footer -->
+  <div id="footer"></div>
+  
+ <!-- JS to include header & footer -->
+  <script>
+    async function loadComponent(id, file) {
+      const response = await fetch(file);
+      const text = await response.text();
+      document.getElementById(id).innerHTML = text;
+    }
+
+    loadComponent('header', 'header.html');
+    loadComponent('footer', 'footer.html');
+
+    // USP Card Click Handler
+    document.addEventListener('DOMContentLoaded', function() {
+      const uspCards = document.querySelectorAll('.usp-card');
+      const uspImage = document.getElementById('uspImage');
+
+      uspCards.forEach(card => {
+        card.addEventListener('click', function() {
+          const imageUrl = this.getAttribute('data-image');
+          const title = this.getAttribute('data-title');
+          uspImage.src = imageUrl;
+          uspImage.alt = title;
+
+          // Remove active class from all cards
+          uspCards.forEach(c => c.classList.remove('bg-yellow-400'));
+          // Add active class to clicked card
+          this.classList.add('bg-yellow-400');
+        });
+      });
+
+      // Set first card as active on page load
+      if (uspCards.length > 0) {
+        uspCards[0].classList.add('bg-yellow-400');
+      }
+    });
+
+  </script>
+
+    <script src="popup.js" defer></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
